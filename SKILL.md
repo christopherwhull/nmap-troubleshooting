@@ -94,7 +94,7 @@ PORT     STATE SERVICE        VERSION
 | ssl-cert: Subject: commonName=tplinkwifi.net
 | Subject Alternative Name: DNS:tplinkwifi.net
 1900/tcp open  upnp           MiniUPnP 2.2.2 (UPnP 1.1)
-MAC Address: 68:7F:F0:76:A7:CA (TP-Link Limited)
+MAC Address: 68:7F:F0:00:00:01 (TP-Link Limited)
 Aggressive OS guesses: OpenWrt 0.9 - 7.09 (Linux 2.4.30 - 2.4.34) (97%), DD-WRT v24-sp1 (Linux 2.4.36) (96%)
 Network Distance: 1 hop
 Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
